@@ -51,6 +51,8 @@ export function App() {
                   ? 'Casino Revenue Extraction & Retention Analyzer'
                   : 'Hệ Thống Phân Tích Chiến Lược Thu Lợi & Giữ Chân Của Casino'}
               </h1>
+	      < p > Developed by Long Nguyen 
+	      </p>
               <p className="text-xs text-slate-400">
                 {lang === 'en'
                   ? 'Modeling the >60% Profit-Seeking Demographic (Ages 50–67, Benefits, Service Workers, Pre-Retirees)'
